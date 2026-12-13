@@ -9,18 +9,10 @@
 </a>
 
 <p>
-  <a href="https://linkedin.com/in/gadu-sai-teja-574517336">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8+PC9zdmc%2B&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://saiteja.page.gd">
-    <img src="https://img.shields.io/badge/Portfolio-1E293B?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8+PGxpbmUgeDE9IjIiIHkxPSIxMiIgeDI9IjIyIiB5Mj0iMTIiLz48cGF0aCBkPSJNMTIgMmExNS4zIDE1LjMgMCAwIDEgNCAxMCAxNS4zIDE1LjMgMCAwIDEtNCAxMCAxNS4zIDE1LjMgMCAwIDEtNC0xMCAxNS4zIDE1LjMgMCAwIDEgNC0xMHoiLz48L3N2Zz4%3D&logoColor=white" alt="Portfolio" />
-  </a>
-  &nbsp;
-  <a href="mailto:saitejagadu21@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://linkedin.com/in/gadu-sai-teja-574517336"><img src="https://skillicons.dev/icons?i=linkedin" height="32" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:saitejagadu21@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="32" alt="Email" /></a>
 </p>
+
+**Portfolio:** [saiteja.page.gd](https://saiteja.page.gd)
 
 </div>
 
@@ -61,12 +53,7 @@ Third-year **B.Tech Information Technology** student at **GMR Institute of Techn
     <td width="50%" valign="top">
       <h4>Full-Stack E-Commerce Platform</h4>
       <p>
-        <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://skillicons.dev/icons?i=spring,react,ts,postgres,redis,docker,aws" height="28" alt="Spring Boot, React, TypeScript, PostgreSQL, Redis, Docker, AWS" />
       </p>
       <ul>
         <li>Production-style REST API with Spring Boot, Spring Data JPA, and PostgreSQL supporting pagination, filtering, and global exception handling.</li>
@@ -78,11 +65,7 @@ Third-year **B.Tech Information Technology** student at **GMR Institute of Techn
     <td width="50%" valign="top">
       <h4>AI Support &amp; Order Assistant System</h4>
       <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-        <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://skillicons.dev/icons?i=java,spring,py,react,postgres" height="28" alt="Java, Spring Boot, Python, React, PostgreSQL" />
       </p>
       <ul>
         <li>AI-powered support chat widget integrated with an LLM API and backend order-lookup endpoints.</li>
@@ -95,10 +78,7 @@ Third-year **B.Tech Information Technology** student at **GMR Institute of Techn
     <td colspan="2" valign="top">
       <h4>Distributed Microservices System</h4>
       <p>
-        <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-        <img src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose" />
-        <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka" />
-        <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
+        <img src="https://skillicons.dev/icons?i=spring,docker,kafka,rabbitmq" height="28" alt="Spring Boot, Docker, Kafka, RabbitMQ" />
       </p>
       <ul>
         <li>Decoupled core workflows into independent services (Order Service and Inventory/Notification Service) communicating asynchronously.</li>
