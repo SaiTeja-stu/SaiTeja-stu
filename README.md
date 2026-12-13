@@ -104,13 +104,17 @@ Third-year **B.Tech Information Technology** student at **GMR Institute of Techn
 
 ---
 
-### Certifications & Leadership
+### Certifications
 
-- **AWS Academy Graduate: Cloud Foundations** — Amazon Web Services (AWS) (Sep 2026)
-- **Advanced Software Engineering Job Simulation** — Walmart USA (Forage) (Jul 2026)
-- **Web Development Fundamentals & Data Fundamentals** — IBM (Aug 2026)
-- **JavaScript Essentials 1 & 2** — Cisco (Aug 2026)
-- **Student Coordinator, ISTE Student Chapter** — GMR Institute of Technology (Jul 2025 – Present): Organized 3 technical events and workshops on Java, OOP, and DSA for 200+ attendees, leading 15+ student volunteers.
+- **AWS Academy Graduate: Cloud Foundations** — Amazon Web Services (AWS) *(Sep 2026)*
+- **Advanced Software Engineering Job Simulation** — Walmart USA (Forage) *(Jul 2026)*
+- **Web Development Fundamentals & Data Fundamentals** — IBM *(Aug 2026)*
+- **JavaScript Essentials 1 & 2** — Cisco *(Aug 2026)*
+
+### Leadership
+
+- **Student Coordinator, ISTE Student Chapter** — GMR Institute of Technology *(Jul 2025 – Present)*
+  - Organized 3 technical events and workshops on Java, OOP, and DSA for 200+ attendees, leading 15+ student volunteers.
 
 ---
 
