@@ -1,7 +1,6 @@
 <div align="center">
 
 # Gadu Sai Teja
-
 **Full-Stack Developer (SDE-1)**
 
 <a href="https://github.com/SaiTeja-stu">
