@@ -2,10 +2,10 @@
 
 # Gadu Sai Teja
 
-**Full-Stack Java Developer · Android & Cross-Platform Engineer**
+**Software Development Engineer · Full-Stack Developer**
 
 <a href="https://github.com/SaiTeja-stu">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&height=36&lines=Spring+Boot+3+%26+Java+21+Microservices;Native+Android+(MVVM)+%26+Flutter+Apps;React+18+%26+Modern+UI%2FUX+Systems" alt="Developer Focus" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&height=36&lines=Building+Scalable+Full-Stack+%26+Backend+Systems;Spring+Boot+3+%C2%B7+React+18+%C2%B7+REST+APIs;Clean+Architecture+%26+Problem+Solving;Mobile+Engineering+(Android+%26+Flutter)" alt="Developer Focus" />
 </a>
 
 <p>
@@ -33,7 +33,7 @@ B.Tech IT undergraduate at **GMR Institute of Technology** (CGPA **8.59/10.0**),
 - **Backend & Web:** Spring Boot 3, Java 21, REST APIs, React 18, Node.js, Express
 - **Mobile:** Native Android (MVVM, Room DB, CameraX) and cross-platform Flutter
 - **Interests:** Cyber-threat detection, geolocation enforcement systems, and UI/UX design systems
-- **Status:** Open to Software Engineering Internships & Full-Stack Developer roles
+- **Status:** Open to Software Development Engineer (SDE) & Full-Stack Developer roles
 
 ---
 
